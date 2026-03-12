@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OneloveDeejays</title>
+<style>
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#0f0f0f;color:white}
+header{background:#111;padding:20px;position:sticky;top:0}
+nav{display:flex;justify-content:space-between;align-items:center}
+nav a{color:white;text-decoration:none;margin:0 10px;font-weight:bold}
+.hero{padding:80px 20px;text-align:center;background:linear-gradient(135deg,#111,#1f1f1f)}
+.hero h1{font-size:48px;margin-bottom:10px}
+.section{padding:60px 20px;max-width:1000px;margin:auto}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px}
+.card{background:#1b1b1b;padding:20px;border-radius:10px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:15px}
+.gallery div{background:#222;height:150px;border-radius:8px;display:flex;align-items:center;justify-content:center}
+.contact{background:#111}
+footer{text-align:center;padding:20px;background:#000}
+button{background:#ff3c3c;border:none;padding:12px 20px;color:white;font-weight:bold;border-radius:6px;cursor:pointer}
+input,textarea{width:100%;padding:10px;margin:10px 0;border-radius:6px;border:none}
+</style>
+</head>
+<body>
+
+<header>
+<nav>
+<h2>🎧 OneloveDeejays</h2>
+<div>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#events">Events</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<h1>Welcome to OneloveDeejays</h1>
+<p>Music • Events • Professional Sound</p>
+<p>Kampala's exciting DJ and entertainment service for weddings, parties, and corporate events.</p>
+<button onclick="document.getElementById('contact').scrollIntoView()">Book a DJ</button>
+</section>
+
+<section class="section" id="about">
+<h2>About Us</h2>
+<p>OneloveDeejays is a professional DJ and entertainment agency based in Kisaasi – Kyanja Road, Kampala. Our DJs specialize in Afrobeat, Amapiano, Hip-Hop, Dancehall, EDM and more.</p>
+<p>With years of experience performing at weddings, clubs, and private parties, we make sure every event has the perfect soundtrack.</p>
+
+<div class="cards">
+<div class="card">Professional DJs</div>
+<div class="card">High-quality sound systems</div>
+<div class="card">Wide music selection</div>
+<div class="card">Reliable event service</div>
+<div class="card">Experienced entertainers</div>
+</div>
+</section>
+
+<section class="section" id="events">
+<h2>Events & Bookings</h2>
+<div class="cards">
+<div class="card">🎉 Weddings</div>
+<div class="card">🎉 Birthday Parties</div>
+<div class="card">🎉 Corporate Events</div>
+<div class="card">🎉 Nightclubs</div>
+<div class="card">🎉 Private Parties</div>
+<div class="card">🎉 Festivals</div>
+</div>
+<p style="margin-top:20px">📞 Book a DJ: +256 754 058125</p>
+</section>
+
+<section class="section" id="gallery">
+<h2>Gallery</h2>
+<div class="gallery">
+<div>Event Photo</div>
+<div>DJ Performance</div>
+<div>Party Crowd</div>
+<div>Festival Setup</div>
+</div>
+</section>
+
+<section class="section contact" id="contact">
+<h2>Contact & Booking</h2>
+<p>📍 Kisaasi – Kyanja Rd, Kampala, Uganda</p>
+<p>📞 +256 754 058125</p>
+<p>🌐 www.onelovedeejays.com</p>
+<p>⭐ Rating: 4.9 (8 reviews)</p>
+
+<h3>Send a Booking Request</h3>
+<form>
+<input type="text" placeholder="Your Name" required>
+<input type="email" placeholder="Your Email" required>
+<textarea placeholder="Event details..."></textarea>
+<button type="submit">Send Booking Request</button>
+</form>
+</section>
+
+<footer>
+<p>© 2026 OneloveDeejays | Kampala Uganda</p>
+</footer>
+
+</body>
+</html>
